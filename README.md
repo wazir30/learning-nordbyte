@@ -1,3 +1,3 @@
 # learning-nordbyte
 
-## BELAJAR BELAJAR BELAJAR!!
+### BELAJAR BELAJAR BELAJAR!!

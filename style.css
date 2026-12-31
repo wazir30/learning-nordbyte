@@ -1,42 +1,8 @@
 body {
     font-family: noto sans mono, sans-serif;
+    background-color: #021d4a;
 }
 
-img {
-    max-width: 100%;
-    height: auto;
-    border-radius: 8px;
-}
-
-.navbar {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 0.5rem;
-    outline: 2px solid #93c5fd;
-}
-
-@media (min-width: 640px) {
-    .navbar {
-        flex-direction: row;
-        justify-content: space-between;
-    }
-}
-
-.navbar ul {
-    display: flex;
-    gap: 1.5rem;
-    list-style: none;
-    margin: 0;
-    padding: 0;
-}
-
-.navbar a {
-    text-decoration: none;
-}
-.navbar a:hover {
-    color: royalblue;
-}
 p {
     color: #ddd;
     line-height: 1.6;
@@ -47,6 +13,67 @@ p {
     box-sizing: border-box;
 }
 
+.navbar {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    border-radius: 8px;
+    border-bottom-color: #6348ff;
+    background-color: #6348ff;
+    position: sticky;
+    padding: 0.5rem;
+}
+.navbar ul {
+    display: flex;
+    gap: 1.5rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+.navbar a {
+    text-decoration: none;
+    color: #000000;
+}
+.navbar a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+@media (min-width: 640px) {
+    .navbar {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+}
+
+#tentang, #projek, #kontak {
+    padding-top: 1rem;
+}
+.isi_tentang {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+    align-items: center;
+}
+.isi_tentang img {
+    display: grid;
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    border: #ddd 1px solid;
+}
+
+@media (min-width: 1024px) {
+    .isi_tentang {
+        grid-template-columns: 1fr 1fr;
+    }
+    .isi_tentang img {
+        justify-self: right;
+        max-width: 90%;
+        order: 2;
+    }
+}
+
 .card {
     background-color: #6c72ee;
     padding: 0.75rem;
@@ -54,24 +81,20 @@ p {
     border-radius: 8px;
 }
 
-.proyeks {
+.isi_projek {
     display: grid;
     grid-template-columns: 1fr;
     gap:0.75rem;
 }
 
 @media (min-width: 640px) {
-    .proyeks {
+    .isi_projek {
         grid-template-columns: repeat(2, 1fr);
     }
 }
 
 @media (min-width: 1024px) {
-    .proyeks {
+    .isi_projek {
         grid-template-columns: repeat(3, 1fr);
     }
-}
-
-#tentang {
-    padding-top: 10px;
 }
